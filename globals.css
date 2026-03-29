@@ -1,0 +1,80 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois+Shadow&family=Sacramento&display=swap');
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter", "weight": "var(--single-line-body-base-font-weight)", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter";
+  src: local("Inter");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Bold";
+  src: local("Inter-Bold");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Jacques Francois Shadow-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Jacques Francois Shadow-Regular";
+  src: local("Jacques Francois Shadow-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Regular";
+  src: local("Inter-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-ThinItalic", "weight": "100", "style": "italic", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-ThinItalic";
+  src: local("Inter-ThinItalic");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Roboto-Medium", "weight": "500", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Roboto-Medium";
+  src: local("Roboto-Medium");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Faustina-Medium", "weight": "500", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Faustina-Medium";
+  src: local("Faustina-Medium");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Russo One-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Russo One-Regular";
+  src: local("Russo One-Regular");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Black", "weight": "900", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Black";
+  src: local("Inter-Black");
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Londrina Shadow-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Londrina Shadow-Regular";
+  src: local("Londrina Shadow-Regular");
+}
